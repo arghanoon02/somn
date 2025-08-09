@@ -1,2 +1,2 @@
-# somn
-first smnia project
+# somni game
+first somnia projectits just beggining
